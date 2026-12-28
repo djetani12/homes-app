@@ -1,0 +1,17 @@
+
+# Dependencies
+node_modules/
+
+# Angular cache
+.angular/
+
+# Build output
+dist/
+coverage/
+
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+.env.*
